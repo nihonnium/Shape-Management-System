@@ -52,3 +52,18 @@ Inheritance: Subclasses inheriting common logic from the abstract Shape class.
 Polymorphism: Handling different shape objects through a single Shape reference.
 
 Abstraction: Defining abstract methods for area and perimeter calculations.
+
+
+5. How to Run
+
+1 - Ensure you have the Java Development Kit (JDK) installed.
+
+2 - Download or clone this repository.
+
+3 - Compile the files:
+
+  javac *.java
+
+4 - Run the application:
+
+  java ShapeManagement
