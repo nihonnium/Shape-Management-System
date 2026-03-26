@@ -17,7 +17,9 @@ Dynamic Storage: Manage shapes using a centralized list (ShapeList).
 
 Geometric Calculations: Automatically calculate the area and perimeter for each shape.
 
-Transformations: * Translation: Move shapes across a 2D plane (x, y).
+Transformations: 
+
+Translation: Move shapes across a 2D plane (x, y).
 
 Scaling: Increase or decrease the size of shapes based on a factor.
 
